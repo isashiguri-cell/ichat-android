@@ -1,0 +1,13 @@
+{
+  "appId": "com.ichat.messenger",
+  "appName": "iChat 2027",
+  "webDir": "www",
+  "server": {
+    "url": "https://ichat-revork2.onrender.com",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0b101d"
+  }
+}
