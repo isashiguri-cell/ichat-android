@@ -1,0 +1,12 @@
+{
+  "name": "ichat-android",
+  "version": "3.5.0",
+  "description": "iChat 2027 Android App",
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
